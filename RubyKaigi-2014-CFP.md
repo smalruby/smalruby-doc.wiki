@@ -35,6 +35,18 @@ Kouji Takao, Nobuyuki Honda
 
 ### Bio
 
+Kouji Takao
+
+Company: Network Applied Communication Laboratory Ltd.
+Bio: a leader of the Ruby Programming Shonen-Dan.
+Location: Matsue, Japan
+
+Nobuyuki Honda
+
+Company: Network Applied Communication Laboratory Ltd.
+Bio: a chief education officer of the Ruby Programming Shonen-Dan.
+Location: Matsue, Japan
+
 ### Twitter Username
 
 @takaokouji, @nobyuki
