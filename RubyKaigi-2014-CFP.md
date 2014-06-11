@@ -34,11 +34,9 @@ Kouji Takao, Nobuyuki Honda
 ### Bio
 
 Kouji Takao:
-
 A leader of the Ruby Programming Shounendan.
 
 Nobuyuki Honda:
-
 A chief education officer of the Ruby Programming Shounendan.
 
 ### Twitter Username
@@ -51,7 +49,7 @@ takaokouji, nobyuki
 
 ### Gravatar E-mail Address (Won't be published)
 
-kouji@smalruby.jp, nobyuki@gmail.com
+kouji@smalruby.jp
 
 ### Location
 
@@ -66,3 +64,6 @@ Ruby Programming Shounendan(Rubyプログラミング少年団) / Director, Netw
 No
 
 ### Any Comments? (English or Japanese)
+
+You will hold a great conference!
+Thank you m(_ _)m
