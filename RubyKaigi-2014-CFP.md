@@ -1,11 +1,10 @@
 ### Title
 
-Kids, Fun, Ruby!: Introduce the Smalruby and the Ruby Programming Syounendan
+Kids, Ruby, Fun!: Introduction of the Smalruby and the Ruby Programming Shounendan
 
 ### Description
 
-The Smalruby is a project to teach children fun of programming using Ruby. It provide smalruby-editor that is the visual programming editor.
-This presentation provide introduction of the Smalruby project and describe smalruby-editor's design and implementation.
+We will explain the introduction of the Smalruby and the Ruby Programming Shounendan, For more information about the implementation of the smalruby-editor of the Ruby programming visual editor.
 
 ### Notes (English or Japanese. Won't be published)
 
@@ -34,17 +33,13 @@ Kouji Takao, Nobuyuki Honda
 
 ### Bio
 
-Kouji Takao
+Kouji Takao:
 
-* Company: Network Applied Communication Laboratory Ltd.
-* Bio: a leader of the Ruby Programming Syonendan.
-* Location: Matsue, Japan
+A leader of the Ruby Programming Shounendan.
 
-Nobuyuki Honda
+Nobuyuki Honda:
 
-* Company: Network Applied Communication Laboratory Ltd.
-* Bio: a chief education officer of the Ruby Programming Syonendan.
-* Location: Matsue, Japan
+A chief education officer of the Ruby Programming Shounendan.
 
 ### Twitter Username
 
@@ -64,7 +59,7 @@ Matsue-shi, Shimane-ken in Japan
 
 ### Company / Job Title
 
-Ruby Programming Syonendan(Rubyプログラミング少年団) / Director, Network Applied Communication Laboratory Ltd.(NaCl) / Research Engineer
+Ruby Programming Shounendan(Rubyプログラミング少年団) / Director, Network Applied Communication Laboratory Ltd.(NaCl) / Research Engineer
 
 ### Do you need a Visa? cf: http://goo.gl/T7D4Wk
 
