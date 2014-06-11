@@ -1,11 +1,14 @@
-Title:
+### Title
+
 Introduce the Smalruby project and smalruby-editor(a visual ruby programming editor) design and implementation
 
-Description:
+### Description
+
 The Smalruby is a project to teach children fun of programming using Ruby. It provide smalruby-editor that is the visual programming editor.
 This presentation provide introduction of the Smalruby project and describe smalruby-editor's design and implementation.
 
-Notes (English or Japanese. Won't be published):
+### Notes (English or Japanese. Won't be published)
+
 Rubyプログラミング少年団
 Smalruby
 smalruby-editor
@@ -18,33 +21,42 @@ Rubyも続け！
 待ってろ少年、少女
 いまに作ったたるで！
 
-How long do you want to talk? :
+### How long do you want to talk? 
+
 30min
 
-Spoken language in your talk:
+### Spoken language in your talk
+
 Japanese
 
-Your Name:
+### Your Name
+
 Kouji Takao, Nobuyuki Honda
 
-Bio:
+### Bio
 
-Twitter Username:
+### Twitter Username
+
 @takaokouji, @nobyuki
 
-GitHub Username:
+### GitHub Username
+
 takaokouji, nobyuki
 
-Gravatar E-mail Address (Won't be published):
+### Gravatar E-mail Address (Won't be published)
+
 kouji@smalruby.jp, nobyuki@gmail.com
 
-Location:
+### Location
+
 Matsue-shi, Shimane-ken in Japan
 
-Company / Job Title:
+### Company / Job Title
+
 Ruby Programming Syonendan(Rubyプログラミング少年団) / Director, Network Applied Communication Laboratory Ltd.(NaCl) / Research Engineer
 
-Do you need a Visa? cf: http://goo.gl/T7D4Wk:
+### Do you need a Visa? cf: http://goo.gl/T7D4Wk
+
 No
 
-Any Comments? (English or Japanese):
+### Any Comments? (English or Japanese)
