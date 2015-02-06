@@ -63,7 +63,7 @@ Now, we have Smalruby, so
  * we can hold ruby programming workshops for kids (over *8* years old),
  * our city's government decided to implement jounior high school computer classes using Smalruby by April 2016.
 
-#### 5. Our goal
+#### 5. Goal
 
 私たちのゴールは
 
