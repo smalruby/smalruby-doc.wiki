@@ -88,3 +88,9 @@ Let's grow kids to super ruby programmer!
 しかし、いまの私たちにはSmalrubyがある。Smalrubyを使えば、マウスの操作によって命令ブロックを組み合わせるだけで簡単にRubyのプログラムを作成できる。それだけではなく、命令ブロックとRubyのコードを相互変換する機能があり、この機能によってテキストベースのプログラミングにスムーズに移行できる。
 
 このプレゼンテーションではSmalrubyを紹介します。このプレゼンテーションを聞いたみなさんが、Smalrubyを使ってプログラミングワークショップを開催して、未来のRubyプログラマーを育ててくれることを期待したい。
+
+In the past, we are not easy to use Ruby in programming workshops for kids.  Because there are problems that are typing, Ruby syntax, Ruby library API and English (for Japanese kids).
+
+But now, we have Smalruby.  In Smalruby, you can easily create a Ruby program by simply combining the instruction block by mouse operation, and it's possible to convert between the instruction blocks and Ruby code.  I hope it will be smoothly learn kids a text-based programming.
+
+I will explain Smalruby in this presentation.  I hope you will hold Ruby programming workshops for kids using Smalruby, and Let's grow kids to super ruby programmer!
