@@ -24,6 +24,17 @@ Scratch ( http://scratch.mit.edu/ ) はVisual Programming Editorのひとつで�
 
 Scratchではプログラムの命令をそれぞれ命令ブロックで視覚的に表現します。そして、その命令ブロックを組み合わせてプログラムを作ります。タイピングは必要がありません。国際化によって母国語で使えます。実行も簡単です。これらの機能は、Rubyを利用したプログラミング教育における問題をすべて解決しています。
 
+In the last few years, programming education for elementary and middle school students, has increased world wide. And many kids programming workshops are held recently. For instance, "Hour of Code" project by Code.org held over 77,000 programming events.
+
+Why it was so held?
+
+I believe that we have great tools and materials for teaching programming to kids. It's scratch ( http://scratch.mit.edu/ ).
+
+Scratch is one of a visual programming editor.
+In scratch, instructions are blocks, and combination of blocks describe your program. So you are easy to find instruction and make program. Also Scratch supports internationalization, so Japanese kids are easy to understand everything.
+
+Scratch's features are resolved my problems that is to teach kids Ruby.
+
 #### 3. Smalruby
 
 私はScratchを知って興奮しました。これです。Scratchの機能を持つRuby向けのツールがあればいいのです。
@@ -33,6 +44,10 @@ Scratchではプログラムの命令をそれぞれ命令ブロックで視覚�
 Smalrubyは、Scratchとまったく同じような機能をもつように開発を進めています。
 
 それだけではなく、命令ブロックとRubyのコードを相互に変換できます。これは他のVisual Programming Editorにはない、Smalrubyの特別な機能です。この機能によって、子どもたちがスムーズにテキストベースのプログラミングを学ぶことができます。
+
+So, we have developed Smalruby.  Smalruby has same Scratch's features.
+
+And Smalruby can convert instruction blocks to Ruby code.  Smalruby is also able to transform Ruby code to Instruction blocks!  This 2 way communication is an interesting add for a visual programming editor.  I believe this is a very special feature, and I hope it will be smoothly learn kids a text-based programming.
 
 #### 4. Result
 
