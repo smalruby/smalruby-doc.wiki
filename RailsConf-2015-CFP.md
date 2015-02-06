@@ -14,6 +14,8 @@ Today, we have a great tool to teach kids how to code with Ruby. It's Smalruby. 
 
 私は日本で、6年間、13〜15歳のこどもたちにRubyを教えてきました。それは失敗の連続でした。英語を知らない、タイピングが難しい、Rubyの文法とライブラリのAPIを知らない、このような理由でRubyを学ぶことをやめる子どもがたくさんいました。私は解決方法を探しました。
 
+I tought kids (13-15 years old) Ruby since 6 years ago. It's not success, becase typing is difficult, they don't know Ruby syntax and Ruby library API and Japanese kids also don't know English. So, most of be tought Ruby kids retired to learn Ruby. I was looking for best solution.
+
 #### 2. Scratch
 
 最近、世界ではたくさんの子供向けのプログラミングワークショップが開催されています。ご存知のようにHour of Codeはもっとも活発なものですね。私にとっては難しかったそれがこんなに開催されているのには理由があるはずです。そう、とってもすばらしいツールがあるに違いありません。それはScratchです。
