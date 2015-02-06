@@ -72,6 +72,15 @@ Now, we have Smalruby, so
 
 です。そのためにはみなさんの協力が必要です。興味がある方はぜひ一緒にSmalrubyを開発していきましょう！
 
+Our goal are
+
+ * to provide best tools and materials to learn kids Ruby,
+ * to hold ruby programming workshops for kids in world wide.
+
+So, I need your help.
+
+Let's grow kids to super ruby programmer!
+
 ## Pitch:
 
 これまで、子ども向けのプログラミングワークショップにおいて、Rubyを使うのは難しかった。タイピング、Rubyの文法、ライブラリのAPI、（英語）といった問題があった。
