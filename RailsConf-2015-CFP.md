@@ -33,7 +33,7 @@ I suppose that they have great tools and materials of teaching programming for k
 Scratch is one of a visual programming editor.
 In Scratch, instructions are blocks, and combination of blocks describe your program. So you are easy to find instruction and make program. Also Scratch supports internationalization, so Japanese kids are easy to understand everything.
 
-Scratch's features resolve my problems.
+Scratch's features resolve my problems. This is it !
 
 #### 3. Smalruby
 
