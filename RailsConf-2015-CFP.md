@@ -45,9 +45,9 @@ Smalrubyは、Scratchとまったく同じような機能をもつように開�
 
 それだけではなく、命令ブロックとRubyのコードを相互に変換できます。これは他のVisual Programming Editorにはない、Smalrubyの特別な機能です。この機能によって、子どもたちがスムーズにテキストベースのプログラミングを学ぶことができます。
 
-So, we have developed Smalruby.  Smalruby has the same features as Scratch.
+So, I have developed Smalruby.  Smalruby has the same features as Scratch.
 
-And Smalruby can convert instruction blocks to Ruby code.  Smalruby is also able to transform Ruby code to Instruction blocks!  This 2 way communication is an interesting add for a visual programming editor.  I believe this is a very special feature, and I hope it will be smoothly learn kids a text-based programming.
+Smalruby can convert instruction blocks to Ruby code. Furthermore, Smalruby is also able to transform Ruby code to Instruction blocks!  This 2 way communication is an interesting additonal feature for a visual programming editor.  I believe this is a very special feature, and I hope it will be smoothly learn kids a text-based programming.
 
 #### 4. Result
 
