@@ -28,7 +28,7 @@ For the last few years, programming education, especially for elementary and mid
 
 Why it was so held?
 
-I supposed that they have great tools and materials of teaching programming for kids. That's correct. That tool is Scratch ( http://scratch.mit.edu/ ).
+I suppose that they have great tools and materials of teaching programming for kids. That's correct. That tool is Scratch ( http://scratch.mit.edu/ ).
 
 Scratch is one of a visual programming editor.
 In scratch, instructions are blocks, and combination of blocks describe your program. So you are easy to find instruction and make program. Also Scratch supports internationalization, so Japanese kids are easy to understand everything.
