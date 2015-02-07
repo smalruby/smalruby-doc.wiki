@@ -61,7 +61,7 @@ Now, we have Smalruby, so
 
  * kids learn Ruby more easier,
  * we can hold ruby programming workshops for kids (over *8* years old),
- * our city's government decided to implement jounior high school computer classes using Smalruby by April 2016.
+ * government of Matsue, where I have lived, decided to implement jounior high school computer classes using Smalruby by April 2016.
 
 #### 5. Goal
 
@@ -74,7 +74,7 @@ Now, we have Smalruby, so
 
 Our goal are
 
- * to provide best tools and materials to learn kids Ruby,
+ * to provide best tools and materials to teach kids Ruby,
  * to hold ruby programming workshops for kids in world wide.
 
 So, I need your help.
