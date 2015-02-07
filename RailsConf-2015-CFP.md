@@ -47,7 +47,7 @@ Smalrubyは、Scratchとまったく同じような機能をもつように開�
 
 So, I have developed Smalruby.  Smalruby has the same features as Scratch.
 
-Smalruby can convert instruction blocks to Ruby code. Furthermore, Smalruby is also able to transform Ruby code to Instruction blocks!  This 2 way communication is an interesting additonal feature for a visual programming editor.  I believe this is a very special feature, and I hope it will be smoothly learn kids a text-based programming.
+Smalruby can convert instruction blocks to Ruby code. Furthermore, Smalruby is also able to transform Ruby code to Instruction blocks!  This 2 way communication is an interesting additonal feature for a visual programming editor.  I believe this is a very important feature, and I hope it will be smoothly learn kids a text-based programming.
 
 #### 4. Result
 
