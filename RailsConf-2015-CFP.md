@@ -31,9 +31,9 @@ Why it was so held?
 I suppose that they have great tools and materials of teaching programming for kids. That's correct. That tool is Scratch ( http://scratch.mit.edu/ ).
 
 Scratch is one of a visual programming editor.
-In scratch, instructions are blocks, and combination of blocks describe your program. So you are easy to find instruction and make program. Also Scratch supports internationalization, so Japanese kids are easy to understand everything.
+In Scratch, instructions are blocks, and combination of blocks describe your program. So you are easy to find instruction and make program. Also Scratch supports internationalization, so Japanese kids are easy to understand everything.
 
-Scratch's features are resolved my problems that is to teach kids Ruby.
+Scratch's features are resolved my problems.
 
 #### 3. Smalruby
 
