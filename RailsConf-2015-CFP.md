@@ -24,7 +24,7 @@ Scratch ( http://scratch.mit.edu/ ) はVisual Programming Editorのひとつで�
 
 Scratchではプログラムの命令をそれぞれ命令ブロックで視覚的に表現します。そして、その命令ブロックを組み合わせてプログラムを作ります。タイピングは必要がありません。国際化によって母国語で使えます。実行も簡単です。これらの機能は、Rubyを利用したプログラミング教育における問題をすべて解決しています。
 
-In the last few years, programming education for elementary and middle school students, has increased world wide. And many kids programming workshops are held recently. For instance, "Hour of Code" project by Code.org held over 77,000 programming events.
+For the last few years, programming education, especially for elementary and middle school students, has spreaded out rapidly all over the world. And many kids programming workshops are held recently. For instance, "Hour of Code" project by Code.org held over 77,000 programming events.
 
 Why it was so held?
 
