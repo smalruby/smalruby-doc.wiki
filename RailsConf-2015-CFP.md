@@ -6,9 +6,18 @@ Kids, Ruby, Fun!: Introduction of Smalruby(smɔ́ːrúːbi)
 
 ## Abstract:
 
-Today, we have a great tool to teach kids how to code with Ruby. It's Smalruby. Smalruby is a visual programming editor for Ruby. It's like Scratch that is a project of the Lifelong Kindergarten Group at the MIT Media Lab. And, it has some special features to grow up kid SUPER RUBY PROGRAMMER! So, I will introduce you Smalruby in this presentaion.
+Today, we have a great tool to teach kids how to code with Ruby.  It's Smalruby.  Smalruby is a visual programming editor for Ruby.  It's like Scratch that is a project of the Lifelong Kindergarten Group at the MIT Media Lab.  And, it has some special features to grow up kid SUPER RUBY PROGRAMMER!  So, I will introduce you Smalruby in this presentaion.
 
 ## Details:
+
+#### 0. Preface
+
+Smalruby is a visual programming editor.
+
+ * Source & Install - https://github.com/smalruby/smalruby-editor
+ * Online demo - http://smalruby.herokuapp.com/demo
+
+I will explain Smalruby in this presentation.
 
 #### 1. Background
 
@@ -24,16 +33,15 @@ Scratch ( http://scratch.mit.edu/ ) はVisual Programming Editorのひとつで�
 
 Scratchではプログラムの命令をそれぞれ命令ブロックで視覚的に表現します。そして、その命令ブロックを組み合わせてプログラムを作ります。タイピングは必要がありません。国際化によって母国語で使えます。実行も簡単です。これらの機能は、Rubyを利用したプログラミング教育における問題をすべて解決しています。
 
-For the last few years, programming education, especially for elementary and middle school students, has spreaded out rapidly all over the world. And many kids programming workshops are held recently. For instance, "Hour of Code" project by Code.org held over 77,000 programming events.
+In the last few years, programming education for elementary and middle school students, has increased world wide.  And many kids programming workshops are held recently.  For instance, "Hour of Code" project by Code.org held over 77,000 programming events.
 
 Why it was so held?
 
-I suppose that they have great tools and materials of teaching programming for kids. That's correct. That tool is Scratch ( http://scratch.mit.edu/ ).
+I believe that we have great tools and materials for teaching programming to kids.  It's Scratch ( http://scratch.mit.edu/ ).
 
-Scratch is one of a visual programming editor.
-In Scratch, instructions are blocks, and combination of blocks describe your program. So you are easy to find instruction and make program. Also Scratch supports internationalization, so Japanese kids are easy to understand everything.
+Scratch is one of a visual programming editor.  In Scratch, instructions are blocks, and combination of blocks describe your program.  So you are easy to find instruction and make program.  Also Scratch supports internationalization, so Japanese kids are easy to understand everything.
 
-Scratch's features resolve my problems. This is it !
+Scratch's features resolve above my problems.
 
 #### 3. Smalruby
 
@@ -45,9 +53,9 @@ Smalrubyは、Scratchとまったく同じような機能をもつように開�
 
 それだけではなく、命令ブロックとRubyのコードを相互に変換できます。これは他のVisual Programming Editorにはない、Smalrubyの特別な機能です。この機能によって、子どもたちがスムーズにテキストベースのプログラミングを学ぶことができます。
 
-So, I have developed Smalruby.  Smalruby has the same features as Scratch.
+So, I have developed Smalruby that is included "smalruby-lib" (https://github.com/smalruby/smalruby/) that can manipulate the character in the event-based, and "smalruby-editor" (https://github.com/smalruby/smalruby-editor/) of the Visual ruby programming editor that is a Rails application.
 
-Smalruby can convert instruction blocks to Ruby code. Furthermore, Smalruby is also able to transform Ruby code to Instruction blocks!  This 2 way communication is an interesting additonal feature for a visual programming editor.  I believe this is a very important feature, and I hope it will be smoothly learn kids a text-based programming.
+Smalruby has the same features as Scratch, and can convert instruction blocks to Ruby code, and also is able to transform Ruby code to Instruction blocks!  This 2 way communication is an interesting add for a visual programming editor.  I believe this is a very important feature, and I hope it will be smoothly learn kids a text-based programming.
 
 #### 4. Result
 
@@ -61,7 +69,7 @@ Now, we have Smalruby, so
 
  * kids learn Ruby more easier,
  * we can hold ruby programming workshops for kids (over *8* years old),
- * government of Matsue, where I have lived, decided to implement jounior high school computer classes using Smalruby by April 2016.
+ * our city's government decided to implement jounior high school computer classes using Smalruby by April 2016.
 
 #### 5. Goal
 
